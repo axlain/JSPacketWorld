@@ -15,7 +15,6 @@ export function renderEnvio(envioJson) {
       <div class="k">Conductor</div>         <div class="v">${safe(e.numeroPersonalConductor)}</div>
       <div class="k">Creado por</div>        <div class="v">${safe(e.numeroPersonalColaborador)}</div>
       <div class="k">Costo total</div>       <div class="v">$ ${safe(e.costoTotal)}</div>
-      <div class="k">ID Envío</div>          <div class="v">${safe(e.idEnvio)}</div>
     </div>
   `;
 }

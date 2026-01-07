@@ -5,25 +5,51 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Rastreo - PacketWorld</title>
   <link rel="stylesheet" href="./css/estilos.css" />
+  <link rel="icon" href="data:," />
 </head>
+
 <body>
+  <!-- CARD: BUSCADOR -->
   <div class="card">
-    <h1>Consultar estado de un envío</h1>
-    <p class="muted">Ingresa tu número de guía para ver el envío.</p>
+    <div class="app-header">
+      <img class="logo" src="./img/iconEmpresa.png" alt="PacketWorld" />
+      <div>
+        <h1>Consultar estado de un envío</h1>
+        <p class="muted">Ingresa tu número de guía para ver el envío.</p>
+      </div>
+    </div>
 
     <div class="row">
       <input id="tfGuia" type="text" placeholder="Número de guía" />
       <button id="btnBuscar">Buscar</button>
-      <button id="btnToggleRT" class="ghost">Tiempo real: OFF</button>
+      <button id="btnSeguimiento" class="ghost" disabled>Dar seguimiento a mi envío</button>
     </div>
 
     <div id="msg" class="msg"></div>
   </div>
 
+  <!-- CARD: RESULTADO ENVÍO -->
   <div id="panelEnvio" class="card" style="display:none;">
     <h2>Datos del envío</h2>
     <div id="envioBox"></div>
   </div>
+
+  <!-- MODAL: HISTORIAL -->
+  <div id="modalHistorial" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <h2 id="modalTitle">Seguimiento del envío</h2>
+        <button id="btnCerrarModal" class="modal-close" aria-label="Cerrar">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <div id="historialBox"></div>
+      </div>
+    </div>
+</div>
+
 
   <script type="module" src="./js/app.js"></script>
 </body>
